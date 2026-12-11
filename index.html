@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Boulevard Brundeis | Cafetería, Salad y Açaí en Antofagasta</title>
-  <meta name="description" content="Boulevard Brundeis reúne Brundeis Cafetería, Brundeis Salad y Brundeis Açaí en Av. José Miguel Carrera 1865, Antofagasta. Café de especialidad, pastelería, bowls y un espacio pet friendly.">
+  <title>Boulevard Brundeis | Café, cocina fresca y más en Antofagasta</title>
+  <meta name="description" content="Boulevard Brundeis: café de especialidad, pastelería, bowls, matchas y nuevas propuestas en Av. José Miguel Carrera 1865, Antofagasta. Espacio pet friendly.">
   <link rel="canonical" href="https://brundeis.cl/">
-  <meta name="theme-color" content="#1F2A22">
+  <meta name="theme-color" content="#121210">
 
-  <!-- Redes sociales (WhatsApp, Facebook, Instagram) -->
+  <!-- Vista previa al compartir (WhatsApp, Facebook, Instagram) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CL">
   <meta property="og:site_name" content="Boulevard Brundeis">
   <meta property="og:title" content="Boulevard Brundeis | Antofagasta">
-  <meta property="og:description" content="Cafetería, Salad y Açaí en un mismo lugar. Av. José Miguel Carrera 1865, Antofagasta.">
+  <meta property="og:description" content="Café de especialidad, cocina fresca y mucho más en Av. José Miguel Carrera 1865, Antofagasta.">
   <meta property="og:url" content="https://brundeis.cl/">
   <meta property="og:image" content="https://brundeis.cl/img/og-boulevard.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,11 +27,11 @@
 
   <link rel="preload" href="/fonts/josefin-sans-latin-200-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-
   <link rel="preload" as="image" href="/img/boulevard-1200.webp" imagesrcset="/img/boulevard-768.webp 768w, /img/boulevard-1200.webp 1200w, /img/boulevard-2000.webp 2000w" imagesizes="100vw">
   <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
 
-  <!-- Datos para Google (aparecer con horario y dirección en búsquedas) -->
+  <!-- Datos para Google: dirección, horario y redes -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,7 +41,7 @@
     "image": "https://brundeis.cl/img/og-boulevard.jpg",
     "logo": "https://brundeis.cl/img/logo-512.png",
     "email": "coffeebrundeis@gmail.com",
-    "servesCuisine": ["Cafetería", "Pastelería", "Comida saludable", "Açaí"],
+    "servesCuisine": ["Cafetería", "Pastelería", "Comida saludable"],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Av. José Miguel Carrera 1865",
@@ -52,7 +52,7 @@
     "geo": { "@type": "GeoCoordinates", "latitude": -23.659779, "longitude": -70.4042898 },
     "hasMap": "https://maps.google.com/?cid=16456252471316631457",
     "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "07:00", "closes": "21:30" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "18:00" }
     ],
     "sameAs": ["https://www.instagram.com/brundeis_cafeteria/", "https://www.instagram.com/brundeis_salad/"]
@@ -66,7 +66,7 @@
   <header class="nav" id="nav">
     <div class="nav__inner wrap">
       <a href="#inicio" class="brand" aria-label="Boulevard Brundeis, ir al inicio">
-        <img src="/img/logo.webp" alt="" width="44" height="44">
+        <img src="/img/logo.webp" alt="" width="46" height="46">
         <span class="brand__text">
           <span class="brand__small">Boulevard</span>
           <span class="brand__name">Brundeis</span>
@@ -74,13 +74,13 @@
       </a>
 
       <nav class="nav__links" aria-label="Principal">
-        <a href="#conceptos">Conceptos</a>
+        <a href="#propuestas">Propuestas</a>
         <a href="#el-lugar">El lugar</a>
         <a href="#galeria">Galería</a>
-        <a href="#visitanos">Horarios y ubicación</a>
+        <a href="#visitanos">Horarios</a>
       </nav>
 
-      <a class="btn btn--amber nav__cta" href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Pedir en cafetería</a>
+      <a class="btn btn--wood nav__cta" href="#visitanos">Cómo llegar</a>
 
       <button class="nav__toggle" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
         <span></span><span></span>
@@ -89,12 +89,12 @@
 
     <div class="menu" id="menu" hidden>
       <nav aria-label="Menú móvil">
-        <a href="#conceptos">Conceptos</a>
+        <a href="#propuestas">Propuestas</a>
         <a href="#el-lugar">El lugar</a>
         <a href="#galeria">Galería</a>
         <a href="#visitanos">Horarios y ubicación</a>
       </nav>
-      <a class="btn btn--amber btn--block" href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Pedir en cafetería</a>
+      <a class="btn btn--wood btn--block" href="https://maps.google.com/?cid=16456252471316631457" target="_blank" rel="noopener">Abrir en Google Maps</a>
     </div>
   </header>
 
@@ -108,79 +108,93 @@
       </picture>
 
       <div class="hero__content wrap">
-        <p class="status" data-status>
+        <p class="status intro" style="--d:.1s" data-status>
           <span class="status__dot"></span>
           <span data-status-text>Av. José Miguel Carrera 1865, Antofagasta</span>
         </p>
-        <h1 class="hero__title">Tres cocinas,<br>una sola mesa.</h1>
-        <p class="hero__lead">Café de especialidad y pastelería, bowls frescos y açaí, todo bajo el mismo techo en el centro de Antofagasta. Trae a tu mascota.</p>
-        <div class="hero__actions">
-          <a class="btn btn--amber" href="#conceptos">Ver los tres conceptos</a>
-          <a class="btn btn--ghost" href="#visitanos">Cómo llegar</a>
+        <h1 class="hero__title">
+          <span class="line"><span style="--d:.25s">Un lugar para</span></span>
+          <span class="line"><span style="--d:.4s">cada momento</span></span>
+          <span class="line"><span style="--d:.55s">del día.</span></span>
+        </h1>
+        <p class="hero__lead intro" style="--d:.8s">Del primer café de la mañana a la once con amigos. Café de especialidad, cocina fresca y nuevas propuestas que siguen llegando, en el centro de Antofagasta.</p>
+        <div class="hero__actions intro" style="--d:.95s">
+          <a class="btn btn--wood" href="#propuestas">Descubre el Boulevard</a>
+          <a class="btn btn--ghost" href="#visitanos">Horarios y ubicación</a>
         </div>
       </div>
     </section>
 
-    <!-- ============ CONCEPTOS ============ -->
-    <section class="concepts" id="conceptos" aria-labelledby="conceptos-title">
+    <!-- ============ CINTA EN MOVIMIENTO ============ -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon__track">
+        <span>Café de especialidad</span><i></i><span>Pastelería de autor</span><i></i><span>Bowls a tu gusto</span><i></i><span>Matchas</span><i></i><span>Bebidas frías</span><i></i><span>Pet friendly</span><i></i><span>Y mucho más en camino</span><i></i>
+        <span>Café de especialidad</span><i></i><span>Pastelería de autor</span><i></i><span>Bowls a tu gusto</span><i></i><span>Matchas</span><i></i><span>Bebidas frías</span><i></i><span>Pet friendly</span><i></i><span>Y mucho más en camino</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ PROPUESTAS ============ -->
+    <section class="offer" id="propuestas" aria-labelledby="propuestas-title">
       <div class="wrap">
         <header class="section-head">
-          <h2 id="conceptos-title" class="h2">Elige qué te provoca hoy</h2>
-          <p>Cada concepto tiene su propia carta y su propio horario. Puedes mezclar: un café de un lado, un bowl del otro.</p>
+          <h2 id="propuestas-title" class="h2">Lo que encuentras en el Boulevard</h2>
+          <p>Cada propuesta tiene su carta y su estilo, y todas comparten el mismo salón. Pide de una, combina con otra y quédate el tiempo que quieras.</p>
         </header>
 
-        <div class="concept-list">
+        <div class="offer__list">
 
-          <!-- Cafetería -->
-          <article class="concept concept--cafe">
-            <div class="concept__media">
-              <img src="/img/latte-sm.webp" alt="Latte con arte en la espuma sobre una mesa de madera" loading="lazy" width="534" height="800" style="object-position: center 60%">
+          <article class="card card--cafe" data-reveal>
+            <div class="card__media">
+              <img src="/img/latte-sm.webp" alt="Latte con arte en la espuma sobre una mesa de madera" loading="lazy" width="534" height="800" style="object-position: center 62%">
             </div>
-            <div class="concept__body">
-              <p class="concept__tag">Abierto todos los días</p>
-              <h3 class="concept__name">Brundeis Cafetería</h3>
-              <p>Café de especialidad, pastelería de autor, sándwiches y almuerzos con sazón peruana. El lugar para el desayuno largo o la once con amigos.</p>
-              <p class="concept__hours" data-hours="cafeteria"></p>
-              <div class="concept__actions">
-                <a class="btn btn--dark" href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Ver carta y pedir</a>
-                <a class="btn btn--line btn--line-cafe" href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">Instagram</a>
+            <div class="card__body">
+              <p class="card__tag">Para servir y para llevar</p>
+              <h3 class="card__name">Brundeis Cafetería</h3>
+              <p>Café de especialidad, tortas y pastelería de autor, sándwiches y almuerzos con sazón peruana. Para el desayuno sin apuro o la once que se alarga.</p>
+              <p class="card__hours" data-hours="cafeteria"></p>
+              <div class="card__actions">
+                <a class="btn btn--wood" href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Ver carta</a>
+                <a class="btn btn--outline" href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">Instagram</a>
               </div>
             </div>
           </article>
 
-          <!-- Salad -->
-          <article class="concept concept--salad">
-            <div class="concept__media">
+          <article class="card card--salad card--flip" data-reveal>
+            <div class="card__media">
               <img src="/img/salad-bowl-sm.webp" alt="Bowl de Brundeis Salad con pollo, vegetales y sésamo" loading="lazy" width="800" height="535">
             </div>
-            <div class="concept__body">
-              <p class="concept__tag">Delivery por Uber Eats y PedidosYa</p>
-              <h3 class="concept__name">Brundeis Salad</h3>
-              <p>Bowls que armas a tu gusto, ensaladas y la carta Nutrifit &amp; Proteicos: smoothies, waffles proteicos y desayunos que puedes pedir a cualquier hora.</p>
-              <p class="concept__hours" data-hours="salad"></p>
-              <div class="concept__actions">
-                <a class="btn btn--salad" href="https://brundeis-salad.vercel.app" target="_blank" rel="noopener">Ir a Brundeis Salad</a>
-                <a class="btn btn--line" href="https://menudesayunosfit.vercel.app" target="_blank" rel="noopener">Carta Nutrifit</a>
-                <a class="btn btn--line" href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">Instagram</a>
+            <div class="card__body">
+              <p class="card__tag">Con delivery por Uber Eats y PedidosYa</p>
+              <h3 class="card__name">Brundeis Salad</h3>
+              <p>Bowls que armas ingrediente por ingrediente, ensaladas y la línea Nutrifit &amp; Proteicos: smoothies, waffles y desayunos que se piden a cualquier hora.</p>
+              <p class="card__hours" data-hours="salad"></p>
+              <div class="card__actions">
+                <a class="btn btn--leaf" href="https://brundeis-salad.vercel.app" target="_blank" rel="noopener">Ir a Brundeis Salad</a>
+                <a class="btn btn--outline" href="https://menudesayunosfit.vercel.app" target="_blank" rel="noopener">Carta Nutrifit</a>
+                <a class="btn btn--outline" href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">Instagram</a>
               </div>
             </div>
           </article>
 
-          <!-- Açaí -->
-          <article class="concept concept--acai">
-            <div class="concept__media">
-              <img src="/img/acai-sm.webp" alt="Tres vasos de açaí con fruta y crema, con el logo de Brundeis" loading="lazy" width="800" height="535">
-            </div>
-            <div class="concept__body">
-              <p class="concept__tag">Muy pronto</p>
-              <h3 class="concept__name">Brundeis Açaí</h3>
-              <p>Bowls cremosos y helados de açaí con fruta fresca, granola y frutos secos. Lo estamos terminando de preparar.</p>
-              <p class="concept__hours">Te avisamos en Instagram cuando abra.</p>
-              <div class="concept__actions">
-                <a class="btn btn--acai" href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">Seguir en Instagram</a>
+          <div class="offer__row">
+            <article class="card card--acai card--small" data-reveal>
+              <div class="card__media">
+                <img src="/img/acai-sm.webp" alt="Tres vasos de açaí con fruta y crema, con el logo de Brundeis" loading="lazy" width="800" height="535">
               </div>
-            </div>
-          </article>
+              <div class="card__body">
+                <p class="card__tag">Muy pronto</p>
+                <h3 class="card__name">Brundeis Açaí</h3>
+                <p>Açaí cremoso con fruta fresca, granola y frutos secos. Estamos afinando los últimos detalles.</p>
+              </div>
+            </article>
+
+            <article class="next" data-reveal>
+              <p class="next__tag">En camino</p>
+              <h3 class="next__title">El Boulevard sigue creciendo</h3>
+              <p>Estamos preparando nuevas propuestas para este mismo espacio. Síguenos en Instagram y entérate primero.</p>
+              <a class="btn btn--dark" href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">Seguir a Brundeis</a>
+            </article>
+          </div>
 
         </div>
       </div>
@@ -188,29 +202,39 @@
 
     <!-- ============ EL LUGAR ============ -->
     <section class="place" id="el-lugar" aria-labelledby="lugar-title">
-      <div class="wrap place__grid">
-        <div class="place__text">
-          <h2 id="lugar-title" class="h2">Un salón para quedarse</h2>
-          <p>Muro verde, luz cálida de ratán y mesas de madera. Boulevard Brundeis está pensado para que el café se alargue: para reunirte, para trabajar un rato o para pasar con tu perro después de caminar.</p>
-          <ul class="facts">
-            <li><strong>Pet friendly.</strong> Tu mascota es bienvenida en la terraza.</li>
-            <li><strong>Para trabajar.</strong> Mesas cómodas y ambiente tranquilo durante la mañana.</li>
-            <li><strong>Para llevar.</strong> Todo se puede pedir para servir o al paso.</li>
-          </ul>
+      <div class="wrap">
+        <div class="place__grid">
+          <div class="place__text">
+            <h2 id="lugar-title" class="h2">Un salón para quedarse</h2>
+            <p>Muro verde, luz cálida de ratán y mesas de madera natural. Aquí el café se alarga: vienes a reunirte, a trabajar un rato o a pasar con tu perro después de caminar.</p>
+            <ul class="facts">
+              <li><strong>Pet friendly.</strong> Tu mascota es bienvenida en el paseo.</li>
+              <li><strong>Para trabajar.</strong> Barra y mesas cómodas, con ambiente tranquilo en la mañana.</li>
+              <li><strong>Para llevar.</strong> Todo lo puedes pedir para servir o al paso.</li>
+            </ul>
+          </div>
+          <figure class="place__photo" data-reveal>
+            <img src="/img/entrada-sm.webp" alt="Entrada del Boulevard con plantas, lámparas y el segundo nivel al fondo" loading="lazy" width="534" height="800">
+          </figure>
         </div>
 
-        <!-- Un día en el Boulevard: sí es una secuencia (por horario) -->
+        <!-- Un día en el Boulevard: es una secuencia horaria real -->
         <div class="day" aria-labelledby="dia-title">
           <h3 id="dia-title" class="day__title">Un día en el Boulevard</h3>
-          <ol class="day__list">
-            <li><time>08:00</time><span>Abre Brundeis Salad: smoothies y desayunos Nutrifit.</span></li>
-            <li><time>08:30</time><span>Abre la cafetería. Primer espresso del día.</span></li>
+          <ol class="day__list" data-reveal>
+            <li><time>07:00</time><span>Abrimos. El primer espresso del día.</span></li>
+            <li><time>08:00</time><span>Desayunos Nutrifit y smoothies en Salad.</span></li>
             <li><time>13:00</time><span>Almuerzo: bowls a tu gusto o platos con sazón peruana.</span></li>
-            <li><time>17:00</time><span>Once: pastelería de autor y café.</span></li>
-            <li><time>22:00</time><span>Cierra la cafetería. Hasta mañana.</span></li>
+            <li><time>17:00</time><span>Once con pastelería de autor.</span></li>
+            <li><time>21:30</time><span>Último café. Hasta mañana.</span></li>
           </ol>
         </div>
       </div>
+    </section>
+
+    <!-- ============ NEÓN (el letrero real del local) ============ -->
+    <section class="neon" aria-label="Frase del local">
+      <p class="neon__text" id="neon">Al mal tiempo, un buen postre</p>
     </section>
 
     <!-- ============ GALERÍA ============ -->
@@ -251,9 +275,9 @@
             </button>
           </li>
           <li class="grid__item" data-cat="lugar">
-            <button class="shot" data-full="/img/entrada.webp" data-caption="La entrada">
-              <img src="/img/entrada-sm.webp" alt="Pasillo de entrada del Boulevard con plantas" loading="lazy">
-              <span class="shot__cap">La entrada</span>
+            <button class="shot" data-full="/img/escalera.webp" data-caption="Dos niveles">
+              <img src="/img/escalera-sm.webp" alt="Escalera y segundo nivel del Boulevard" loading="lazy">
+              <span class="shot__cap">Dos niveles</span>
             </button>
           </li>
           <li class="grid__item" data-cat="salad">
@@ -269,15 +293,15 @@
             </button>
           </li>
           <li class="grid__item grid__item--wide" data-cat="lugar">
-            <button class="shot" data-full="/img/barra.webp" data-caption="La barra">
-              <img src="/img/barra-sm.webp" alt="Barra con taburetes, espejos y plantas" loading="lazy">
-              <span class="shot__cap">La barra</span>
+            <button class="shot" data-full="/img/barra.webp" data-caption="Paseo">
+              <img src="/img/barra-sm.webp" alt="Paseo con barra de madera, taburetes, espejos y plantas" loading="lazy">
+              <span class="shot__cap">Paseo</span>
             </button>
           </li>
           <li class="grid__item" data-cat="cafe">
-            <button class="shot" data-full="/img/smoothie.webp" data-caption="Smoothie">
-              <img src="/img/smoothie-sm.webp" alt="Smoothie de frutos rojos en copa" loading="lazy">
-              <span class="shot__cap">Smoothie</span>
+            <button class="shot" data-full="/img/smoothie.webp" data-caption="Bebidas frías">
+              <img src="/img/smoothie-sm.webp" alt="Bebida fría de frutos rojos en copa" loading="lazy">
+              <span class="shot__cap">Bebidas frías</span>
             </button>
           </li>
           <li class="grid__item grid__item--wide" data-cat="salad">
@@ -299,18 +323,13 @@
             </button>
           </li>
           <li class="grid__item" data-cat="cafe">
-            <button class="shot" data-full="/img/matcha.webp" data-caption="Bebidas frías">
-              <img src="/img/matcha-sm.webp" alt="Bebida fría en vaso tallado con espuma" loading="lazy">
-              <span class="shot__cap">Bebidas frías</span>
+            <button class="shot" data-full="/img/matcha.webp" data-caption="Matchas">
+              <img src="/img/matcha-sm.webp" alt="Matcha frío en vaso tallado con espuma" loading="lazy">
+              <span class="shot__cap">Matchas</span>
             </button>
           </li>
         </ul>
       </div>
-    </section>
-
-    <!-- ============ NEÓN (el letrero real del local) ============ -->
-    <section class="neon" aria-label="Frase del local">
-      <p class="neon__text" id="neon">Al mal tiempo, un buen postre</p>
     </section>
 
     <!-- ============ HORARIOS Y UBICACIÓN ============ -->
@@ -324,22 +343,21 @@
           </address>
 
           <div class="visit__buttons">
-            <a class="btn btn--amber" href="https://maps.google.com/?cid=16456252471316631457" target="_blank" rel="noopener">Abrir en Google Maps</a>
-            <a class="btn btn--ghost" href="https://waze.com/ul?ll=-23.659779,-70.4042898&navigate=yes" target="_blank" rel="noopener">Ir con Waze</a>
+            <a class="btn btn--dark" href="https://maps.google.com/?cid=16456252471316631457" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            <a class="btn btn--outline" href="https://waze.com/ul?ll=-23.659779,-70.4042898&navigate=yes" target="_blank" rel="noopener">Ir con Waze</a>
           </div>
 
-          <table class="hours" aria-label="Horarios por concepto">
+          <table class="hours" aria-label="Horarios">
             <thead>
-              <tr><th scope="col">Día</th><th scope="col">Cafetería</th><th scope="col">Salad</th></tr>
+              <tr><th scope="col">Día</th><th scope="col">Boulevard y cafetería</th><th scope="col">Salad</th></tr>
             </thead>
             <tbody id="hoursBody"></tbody>
           </table>
-          <p class="hours__note">Brundeis Açaí abre pronto.</p>
 
           <div class="contact">
             <a href="mailto:coffeebrundeis@gmail.com">coffeebrundeis@gmail.com</a>
-            <a href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">Instagram cafetería: @brundeis_cafeteria</a>
-            <a href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">Instagram Salad: @brundeis_salad</a>
+            <a href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">@brundeis_cafeteria</a>
+            <a href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">@brundeis_salad</a>
           </div>
         </div>
 
@@ -358,15 +376,15 @@
         <div class="faq__list">
           <details>
             <summary>¿Puedo ir con mi perro?</summary>
-            <p>Sí. Boulevard Brundeis es pet friendly y tu mascota es bienvenida en la terraza.</p>
+            <p>Sí. Somos pet friendly y tu mascota es bienvenida en el paseo.</p>
           </details>
           <details>
-            <summary>¿Cómo pido para llevar o a domicilio?</summary>
-            <p>Para la cafetería, usa el botón «Pedir en cafetería», que abre la carta oficial. Brundeis Salad tiene delivery por Uber Eats y PedidosYa.</p>
+            <summary>¿Tienen delivery?</summary>
+            <p>Brundeis Salad tiene delivery por Uber Eats y PedidosYa. La cafetería atiende en el local y para llevar.</p>
           </details>
           <details>
-            <summary>¿Puedo pedir de dos conceptos en la misma mesa?</summary>
-            <p>Sí, todos comparten el mismo salón. Pide un café en la cafetería y un bowl en Salad, y siéntate donde quieras.</p>
+            <summary>¿Puedo combinar pedidos de distintas cartas?</summary>
+            <p>Sí. Todo comparte el mismo salón: pide un café en la cafetería, un bowl en Salad y siéntate donde quieras.</p>
           </details>
         </div>
       </div>
@@ -384,7 +402,7 @@
         </div>
       </div>
       <nav class="footer__links" aria-label="Pie de página">
-        <a href="#conceptos">Conceptos</a>
+        <a href="#propuestas">Propuestas</a>
         <a href="#el-lugar">El lugar</a>
         <a href="#galeria">Galería</a>
         <a href="#visitanos">Horarios</a>

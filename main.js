@@ -8,10 +8,10 @@
 
 const HORARIOS = {
   cafeteria: {
-    nombre: "Cafetería",
+    nombre: "Boulevard y cafetería",
     dias: {
-      1: ["08:30", "22:00"], 2: ["08:30", "22:00"], 3: ["08:30", "22:00"],
-      4: ["08:30", "22:00"], 5: ["08:30", "22:00"], 6: ["08:30", "22:00"],
+      1: ["07:00", "21:30"], 2: ["07:00", "21:30"], 3: ["07:00", "21:30"],
+      4: ["07:00", "21:30"], 5: ["07:00", "21:30"], 6: ["07:00", "21:30"],
       0: ["10:00", "18:00"],
     },
   },
@@ -130,7 +130,12 @@ function galeria() {
   chips.forEach((chip) => chip.addEventListener("click", () => {
     const f = chip.dataset.filter;
     chips.forEach((c) => { const on = c === chip; c.classList.toggle("is-active", on); c.setAttribute("aria-pressed", String(on)); });
-    items.forEach((it) => { it.hidden = !(f === "all" || it.dataset.cat === f); });
+    items.forEach((it) => {
+      const show = f === "all" || it.dataset.cat === f;
+      it.hidden = !show;
+      it.classList.remove("is-shown");
+      if (show) { void it.offsetWidth; it.classList.add("is-shown"); }
+    });
   }));
 }
 
@@ -161,6 +166,16 @@ function neon() {
   io.observe(el);
 }
 
+/* Aparición suave de tarjetas y fotos al bajar */
+function aparecer() {
+  const els = document.querySelectorAll("[data-reveal]");
+  if (!("IntersectionObserver" in window)) { els.forEach((e) => e.classList.add("is-in")); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); } });
+  }, { threshold: 0.18, rootMargin: "0px 0px -40px 0px" });
+  els.forEach((e) => io.observe(e));
+}
+
 document.getElementById("year").textContent = new Date().getFullYear();
 pintarHorarios();
 setInterval(pintarHorarios, 60 * 1000);
@@ -169,3 +184,4 @@ navScroll();
 galeria();
 visor();
 neon();
+aparecer();
