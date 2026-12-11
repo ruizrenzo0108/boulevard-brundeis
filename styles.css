@@ -100,7 +100,7 @@ button { font: inherit; color: inherit; }
 .nav.is-solid, .nav.is-open { background: rgba(18,18,16,.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 1px 0 rgba(255,255,255,.07); }
 .nav__inner { display: flex; align-items: center; gap: 28px; height: 82px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto; }
-.brand img { width: 66px; height: auto; transition: width .3s var(--ease); }
+.brand img { width: 66px; filter: drop-shadow(0 4px 14px rgba(0,0,0,.45)); height: auto; transition: width .3s var(--ease); }
 .nav.is-solid .brand img { width: 54px; }
 .brand__text { display: flex; flex-direction: column; line-height: 1; }
 .brand__small { font-family: var(--display); font-weight: 700; font-size: .76rem; letter-spacing: .34em; color: var(--wood-2); }
