@@ -1,834 +1,409 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es-CL">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Boulevard Brundeis | Antofagasta, Chile</title>
-  <meta name="description" content="Tres experiencias gastronómicas en un mismo lugar. Boulevard Brundeis reúne Brundeis Cafetería, Brundeis Salad y Brundeis Açaí en Antofagasta, Chile.">
-  
-  <!-- Open Graph / Redes Sociales -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boulevard Brundeis | Cafetería, Salad y Açaí en Antofagasta</title>
+  <meta name="description" content="Boulevard Brundeis reúne Brundeis Cafetería, Brundeis Salad y Brundeis Açaí en Av. José Miguel Carrera 1865, Antofagasta. Café de especialidad, pastelería, bowls y un espacio pet friendly.">
+  <link rel="canonical" href="https://brundeis.cl/">
+  <meta name="theme-color" content="#1F2A22">
+
+  <!-- Redes sociales (WhatsApp, Facebook, Instagram) -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Boulevard Brundeis | Gastronomía en Antofagasta">
-  <meta property="og:description" content="Tres experiencias. Un mismo lugar para disfrutar. Cafetería, Salad & Açaí.">
-  <meta property="og:url" content="https://boulevardbrundeis.cl">
-  
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Playfair Display / Cormorant Garamond & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Boulevard Brundeis">
+  <meta property="og:title" content="Boulevard Brundeis | Antofagasta">
+  <meta property="og:description" content="Cafetería, Salad y Açaí en un mismo lugar. Av. José Miguel Carrera 1865, Antofagasta.">
+  <meta property="og:url" content="https://brundeis.cl/">
+  <meta property="og:image" content="https://brundeis.cl/img/og-boulevard.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              cream: '#FAF7F2',
-              warm: '#F4ECE1',
-              sand: '#E8DDD0',
-              coffee: '#2B1E16',
-              espresso: '#1A120D',
-              bronze: '#966F47',
-              gold: '#C5A059',
-              salad: {
-                light: '#EAF0E6',
-                primary: '#4D6341',
-                dark: '#2B3824'
-              },
-              acai: {
-                light: '#F3EAF2',
-                primary: '#5E2750',
-                dark: '#35142D'
-              }
-            }
-          },
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="/fonts/josefin-sans-latin-200-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="preload" as="image" href="/img/boulevard-1200.webp" imagesrcset="/img/boulevard-768.webp 768w, /img/boulevard-1200.webp 1200w, /img/boulevard-2000.webp 2000w" imagesizes="100vw">
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Datos para Google (aparecer con horario y dirección en búsquedas) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Boulevard Brundeis",
+    "url": "https://brundeis.cl/",
+    "image": "https://brundeis.cl/img/og-boulevard.jpg",
+    "logo": "https://brundeis.cl/img/logo-512.png",
+    "email": "coffeebrundeis@gmail.com",
+    "servesCuisine": ["Cafetería", "Pastelería", "Comida saludable", "Açaí"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. José Miguel Carrera 1865",
+      "addressLocality": "Antofagasta",
+      "addressRegion": "Antofagasta",
+      "addressCountry": "CL"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -23.659779, "longitude": -70.4042898 },
+    "hasMap": "https://maps.google.com/?cid=16456252471316631457",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "18:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/brundeis_cafeteria/", "https://www.instagram.com/brundeis_salad/"]
+  }
   </script>
-
-  <style>
-    /* Suavizado tipográfico y detalles editoriales */
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #FAF7F2;
-      color: #1A120D;
-      -webkit-font-smoothing: antialiased;
-    }
-    .font-editorial {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-    }
-    .glass-nav {
-      background: rgba(250, 247, 242, 0.88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-    }
-    /* Estilos sutiles para transiciones */
-    .fade-in {
-      animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(12px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-  </style>
 </head>
-<body class="selection:bg-brand-bronze selection:text-white">
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-  <!-- ========================================================
-       BARRA DE NAVEGACIÓN PRINCIPAL
-       ======================================================== -->
-  <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-brand-sand/60 transition-all duration-300" id="mainHeader">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
-        
-        <!-- Logotipo Oficial Rediseñado en Navbar/Header -->
-        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-brand-bronze rounded-lg p-1 transition-all duration-300">
-  
-        <!-- Contenedor del Logo Circular -->
-        <div class="w-12 h-12 rounded-full overflow-hidden shrink-0 flex items-center justify-center border border-brand-bronze/40 group-hover:border-brand-coffee transition-all duration-300">
-          <img
-            src="/images/logo-b.png"
-            alt="Boulevard Brundeis"
-            class="w-full h-full object-cover scale-[1.29] transition-all duration-300 group-hover:invert"
-          />
-        </div>
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner wrap">
+      <a href="#inicio" class="brand" aria-label="Boulevard Brundeis, ir al inicio">
+        <img src="/img/logo.webp" alt="" width="44" height="44">
+        <span class="brand__text">
+          <span class="brand__small">Boulevard</span>
+          <span class="brand__name">Brundeis</span>
+        </span>
+      </a>
 
-        <!-- Textos de Marca -->
-        <div class="flex flex-col text-left">
-          <span class="text-xs uppercase tracking-[0.28em] text-brand-bronze font-semibold group-hover:text-brand-coffee transition-colors duration-300">
-            Boulevard
-          </span>
-          <span class="font-editorial text-xl sm:text-2xl font-semibold tracking-wider text-brand-coffee group-hover:text-brand-bronze transition-colors duration-300">
-            BRUNDEIS
-          </span>
-        </div>
-        </a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#conceptos">Conceptos</a>
+        <a href="#el-lugar">El lugar</a>
+        <a href="#galeria">Galería</a>
+        <a href="#visitanos">Horarios y ubicación</a>
+      </nav>
 
-        <!-- Enlaces Desktop -->
-        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
-          <a href="#conceptos" class="text-brand-coffee/80 hover:text-brand-coffee transition-colors">Conceptos</a>
-          <a href="#sobre-nosotros" class="text-brand-coffee/80 hover:text-brand-coffee transition-colors">El Boulevard</a>
-          <a href="#galeria" class="text-brand-coffee/80 hover:text-brand-coffee transition-colors">Galería</a>
-          <a href="#ubicacion" class="text-brand-coffee/80 hover:text-brand-coffee transition-colors">Ubicación y Horarios</a>
-        </nav>
+      <a class="btn btn--amber nav__cta" href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Pedir en cafetería</a>
 
-        <!-- CTA Directo -->
-        <!--div class="hidden md:flex items-center gap-4">
-          <a href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" 
-             target="_blank" 
-             rel="noopener noreferrer"
-             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs uppercase tracking-wider font-semibold bg-brand-coffee text-brand-cream hover:bg-brand-bronze transition-all duration-300 shadow-sm hover:shadow-md">
-            <span>Pedir en Cafetería</span>
-            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-          </a>
-        </div-->
-
-        <!-- Botón Menú Móvil -->
-        <div class="md:hidden flex items-center">
-          <button id="mobileMenuBtn" 
-                  aria-label="Abrir menú de navegación"
-                  class="p-2.5 rounded-lg text-brand-coffee hover:bg-brand-warm/80 transition-colors">
-            <i data-lucide="menu" id="menuIconOpen" class="w-6 h-6"></i>
-            <i data-lucide="x" id="menuIconClose" class="w-6 h-6 hidden"></i>
-          </button>
-        </div>
-      </div>
+      <button class="nav__toggle" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
     </div>
 
-    <!-- Menú Desplegable Móvil -->
-    <div id="mobileMenu" class="md:hidden hidden border-b border-brand-sand/60 bg-brand-cream/98 px-6 pt-3 pb-6 space-y-4">
-      <nav class="flex flex-col space-y-3 text-base font-medium">
-        <a href="#conceptos" class="mobile-nav-link text-brand-coffee py-2 border-b border-brand-sand/40">Conceptos Gastronómicos</a>
-        <a href="#sobre-nosotros" class="mobile-nav-link text-brand-coffee py-2 border-b border-brand-sand/40">El Boulevard</a>
-        <a href="#galeria" class="mobile-nav-link text-brand-coffee py-2 border-b border-brand-sand/40">Galería de Experiencias</a>
-        <a href="#ubicacion" class="mobile-nav-link text-brand-coffee py-2 border-b border-brand-sand/40">Ubicación y Contacto</a>
+    <div class="menu" id="menu" hidden>
+      <nav aria-label="Menú móvil">
+        <a href="#conceptos">Conceptos</a>
+        <a href="#el-lugar">El lugar</a>
+        <a href="#galeria">Galería</a>
+        <a href="#visitanos">Horarios y ubicación</a>
       </nav>
-      <div class="pt-2">
-        <a href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" 
-           target="_blank" 
-           rel="noopener noreferrer"
-           class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full text-sm font-semibold uppercase tracking-wider bg-brand-coffee text-brand-cream hover:bg-brand-bronze transition-colors">
-          <span>Pedir en Brundeis Cafetería</span>
-          <i data-lucide="external-link" class="w-4 h-4"></i>
-        </a>
-      </div>
+      <a class="btn btn--amber btn--block" href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Pedir en cafetería</a>
     </div>
   </header>
 
-  <!-- ========================================================
-       HERO SECTION
-       ======================================================== -->
-  <section id="inicio" class="relative min-h-[92vh] flex items-center justify-center pt-24 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
-    <!-- Imagen de Fondo con Overlay Editorial -->
-    <div class="absolute inset-0 z-0">
-      <img src="images/ambiente_cafeteria.jpg" 
-           alt="Terraza y ambiente Boulevard Brundeis Antofagasta" 
-           class="w-full h-full object-cover object-center filter brightness-[0.78] contrast-[1.05]"
-           loading="eager"
-           onerror="this.src='https://placehold.co/1920x1080/2b1e16/faf7f2?text=Boulevard+Brundeis'">
-      <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/90 via-brand-coffee/40 to-brand-espresso/60"></div>
-    </div>
+  <main id="contenido">
 
-    <!-- Contenido Hero -->
-    <div class="relative z-10 max-w-4xl mx-auto text-center text-white space-y-6">
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/10 backdrop-blur-md text-xs sm:text-sm tracking-widest uppercase text-brand-warm">
-        <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
-        <span>Antofagasta, Chile</span>
-      </div>
+    <!-- ============ PORTADA ============ -->
+    <section class="hero" id="inicio">
+      <picture class="hero__img">
+        <source type="image/webp" srcset="/img/boulevard-768.webp 768w, /img/boulevard-1200.webp 1200w, /img/boulevard-2000.webp 2000w" sizes="100vw">
+        <img src="/img/boulevard-1200.jpg" srcset="/img/boulevard-768.jpg 768w, /img/boulevard-1200.jpg 1200w, /img/boulevard-2000.jpg 2000w" sizes="100vw" alt="Salón de Boulevard Brundeis: muro verde con letrero de neón, lámparas de ratán y mesas de madera" width="2000" height="1301" fetchpriority="high">
+      </picture>
 
-      <h1 class="font-editorial text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-normal leading-[1.08] tracking-tight">
-        Diferentes propuestas. <br class="hidden sm:inline">
-        <span class="italic font-light text-brand-sand">Un mismo espacio</span> para compartir.
-      </h1>
-
-      <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-brand-warm/90 font-light leading-relaxed">
-        El punto de encuentro gastronómico que reúne café de especialidad y pastelería de autor, cocina fresca y el auténtico sabor del açaí en el corazón de Antofagasta.
-      </p>
-
-      <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#conceptos" 
-           class="w-full sm:w-auto px-8 py-4 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-widest bg-brand-cream text-brand-coffee hover:bg-brand-warm transition-all duration-300 shadow-lg hover:shadow-xl text-center">
-          Explorar los 3 Conceptos
-        </a>
-        <a href="#ubicacion" 
-           class="w-full sm:w-auto px-8 py-4 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-widest border border-white/40 text-white hover:bg-white/10 backdrop-blur-sm transition-all duration-300 text-center">
-          Ver Ubicación & Horarios
-        </a>
-      </div>
-
-      <!-- Métricas / Sellos confirmados -->
-      <div class="pt-10 grid grid-cols-3 max-w-md mx-auto border-t border-white/20 text-center">
-        <div class="px-2">
-          <span class="block font-editorial text-2xl sm:text-3xl text-brand-sand">3</span>
-          <span class="text-[11px] sm:text-xs text-white/70 uppercase tracking-wider">Conceptos</span>
-        </div>
-        <div class="px-2 border-x border-white/20">
-          <span class="block font-editorial text-2xl sm:text-3xl text-brand-sand">Local</span>
-          <span class="text-[11px] sm:text-xs text-white/70 uppercase tracking-wider">Av. Carrera</span>
-        </div>
-        <div class="px-2">
-          <span class="block font-editorial text-2xl sm:text-3xl text-brand-sand">🐾</span>
-          <span class="text-[11px] sm:text-xs text-white/70 uppercase tracking-wider">Pet Friendly</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Indicador de Scroll -->
-    <a href="#conceptos" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/60 hover:text-white transition-colors animate-bounce">
-      <i data-lucide="chevron-down" class="w-6 h-6"></i>
-    </a>
-  </section>
-
-  <!-- ========================================================
-       SECCIÓN: PRESENTACIÓN DE LA MARCA
-       ======================================================== -->
-  <section id="sobre-nosotros" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-      
-      <div class="lg:col-span-6 space-y-6">
-        <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.25em] text-brand-bronze">
-          <span class="w-8 h-[1px] bg-brand-bronze"></span>
-          <span>Boulevard Brundeis</span>
-        </div>
-        <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-brand-coffee leading-tight">
-          Un espacio pensado para conectar con tus momentos favoritos.
-        </h2>
-        <div class="space-y-4 text-brand-coffee/80 text-base sm:text-lg leading-relaxed font-light">
-          <p>
-            Boulevard Brundeis es un espacio gastronómico en constante evolución en el corazón de Antofagasta. En una sola dirección convergen el café de autor, opciones frescas y saludables, y preparaciones llenas de energía creadas para acompañar tu rutina diaria.
-          </p>
-          <p>
-            Nuestro punto de encuentro en Av. José Miguel Carrera 1865 integra áreas de salón y un agradable paseo, ofreciendo un entorno pet-friendly ideal para desconectar, trabajar o reunirse con quienes más quieres.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-2 gap-4 pt-2">
-          <div class="p-4 rounded-xl bg-brand-warm/60 border border-brand-sand/60">
-            <i data-lucide="coffee" class="w-5 h-5 text-brand-bronze mb-2"></i>
-            <h4 class="font-medium text-sm text-brand-coffee">Carta Confirmada</h4>
-            <p class="text-xs text-brand-coffee/70 mt-1">Plataforma digital activa para pedidos de cafetería.</p>
-          </div>
-          <div class="p-4 rounded-xl bg-brand-warm/60 border border-brand-sand/60">
-            <i data-lucide="sparkles" class="w-5 h-5 text-brand-bronze mb-2"></i>
-            <h4 class="font-medium text-sm text-brand-coffee">En Crecimiento</h4>
-            <p class="text-xs text-brand-coffee/70 mt-1">Próxima integración online de conceptos Salad y Açaí.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Composición Editorial de Imágenes -->
-      <div class="lg:col-span-6 grid grid-cols-2 gap-4 relative">
-        <div class="space-y-4">
-          <div class="overflow-hidden rounded-2xl shadow-md aspect-[3/4]">
-            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" 
-                 alt="Salón y cafetería Boulevard Brundeis" 
-                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                 loading="lazy"
-                 onerror="this.src='https://placehold.co/600x800/2b1e16/faf7f2?text=Salon+Brundeis'">
-          </div>
-          <div class="p-4 rounded-2xl bg-brand-coffee text-brand-cream text-center">
-            <span class="block font-editorial text-2xl font-normal text-brand-sand">Paseo & Salón</span>
-            <span class="text-xs text-brand-warm/70 uppercase tracking-wider">Espacios para cada ocasión</span>
-          </div>
-        </div>
-        <div class="space-y-4 pt-8">
-          <div class="overflow-hidden rounded-2xl shadow-md aspect-[3/4]">
-            <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=800&q=80" 
-                 alt="Terraza al aire libre en Boulevard Brundeis" 
-                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-                 loading="lazy"
-                 onerror="this.src='https://placehold.co/600x800/2b1e16/faf7f2?text=Terraza+Brundeis'">
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================================================
-       SECCIÓN: LOS TRES CONCEPTOS
-       ======================================================== -->
-  <section id="conceptos" class="py-20 sm:py-28 bg-brand-warm/50 border-y border-brand-sand/70">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <!-- Encabezado de Sección -->
-      <div class="max-w-2xl mx-auto text-center space-y-4 mb-16 sm:mb-20">
-        <span class="text-xs font-semibold uppercase tracking-[0.28em] text-brand-bronze">Nuestros Espacios</span>
-        <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-brand-coffee">
-          Elige tu experiencia
-        </h2>
-        <p class="text-brand-coffee/75 text-base sm:text-lg font-light">
-          Cada concepto cuenta con su propia personalidad culinaria, unidos bajo la excelencia de Boulevard Brundeis.
+      <div class="hero__content wrap">
+        <p class="status" data-status>
+          <span class="status__dot"></span>
+          <span data-status-text>Av. José Miguel Carrera 1865, Antofagasta</span>
         </p>
+        <h1 class="hero__title">Tres cocinas,<br>una sola mesa.</h1>
+        <p class="hero__lead">Café de especialidad y pastelería, bowls frescos y açaí, todo bajo el mismo techo en el centro de Antofagasta. Trae a tu mascota.</p>
+        <div class="hero__actions">
+          <a class="btn btn--amber" href="#conceptos">Ver los tres conceptos</a>
+          <a class="btn btn--ghost" href="#visitanos">Cómo llegar</a>
+        </div>
       </div>
+    </section>
 
-      <!-- Tarjetas de los 3 Conceptos -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+    <!-- ============ CONCEPTOS ============ -->
+    <section class="concepts" id="conceptos" aria-labelledby="conceptos-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="conceptos-title" class="h2">Elige qué te provoca hoy</h2>
+          <p>Cada concepto tiene su propia carta y su propio horario. Puedes mezclar: un café de un lado, un bowl del otro.</p>
+        </header>
 
-        <!-- 1. BRUNDEIS CAFETERÍA (ACTIVO) -->
-        <div class="group bg-brand-cream rounded-3xl overflow-hidden border border-brand-sand shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col">
-          <!-- Imagen de Portada de Tarjeta -->
-          <div class="relative aspect-[4/3] overflow-hidden bg-brand-coffee">
-            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" 
-                 alt="Brundeis Cafetería - Café y pastelería" 
-                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                 loading="lazy"
-                 onerror="this.src='https://placehold.co/800x600/2b1e16/faf7f2?text=Brundeis+Cafeteria'">
-            <div class="absolute top-4 left-4">
-              <span class="px-3.5 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-brand-coffee text-brand-cream shadow-sm">
-                Carta Disponible
-              </span>
+        <div class="concept-list">
+
+          <!-- Cafetería -->
+          <article class="concept concept--cafe">
+            <div class="concept__media">
+              <img src="/img/latte-sm.webp" alt="Latte con arte en la espuma sobre una mesa de madera" loading="lazy" width="534" height="800" style="object-position: center 60%">
             </div>
-          </div>
-
-          <!-- Contenido -->
-          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase tracking-widest text-brand-bronze font-semibold">Concepto 01</span>
-                <span class="text-xs text-brand-coffee/60 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3.5 h-3.5"></i> Lun - Dom
-                </span>
+            <div class="concept__body">
+              <p class="concept__tag">Abierto todos los días</p>
+              <h3 class="concept__name">Brundeis Cafetería</h3>
+              <p>Café de especialidad, pastelería de autor, sándwiches y almuerzos con sazón peruana. El lugar para el desayuno largo o la once con amigos.</p>
+              <p class="concept__hours" data-hours="cafeteria"></p>
+              <div class="concept__actions">
+                <a class="btn btn--dark" href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Ver carta y pedir</a>
+                <a class="btn btn--line btn--line-cafe" href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">Instagram</a>
               </div>
-              <h3 class="font-editorial text-2xl sm:text-3xl text-brand-coffee font-medium">
-                Brundeis Cafetería
-              </h3>
-              <p class="text-sm text-brand-coffee/80 leading-relaxed font-light">
-                Café de especialidad, pastelería artesanal, sándwiches seleccionados y una carta de almuerzos con platos fusión y sazón peruana, ideales para acompañar tu día en un ambiente acogedor.
-              </p>
             </div>
+          </article>
 
-            <div class="pt-4 border-t border-brand-sand/70">
-              <a href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" 
-                 target="_blank" 
-                 rel="noopener noreferrer"
-                 class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-brand-coffee text-brand-cream hover:bg-brand-bronze transition-all duration-300 shadow-sm group-hover:shadow-md">
-                <span>Ver Carta & Pedir</span>
-                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-              </a>
-              <p class="text-[11px] text-center text-brand-coffee/60 mt-2">
-                Abre directamente el menú y pedidos oficiales
-              </p>
+          <!-- Salad -->
+          <article class="concept concept--salad">
+            <div class="concept__media">
+              <img src="/img/salad-bowl-sm.webp" alt="Bowl de Brundeis Salad con pollo, vegetales y sésamo" loading="lazy" width="800" height="535">
             </div>
-          </div>
-        </div>
-
-        <!-- 2. BRUNDEIS SALAD (PRÓXIMAMENTE) -->
-        <div class="group bg-brand-cream rounded-3xl overflow-hidden border border-brand-salad-primary/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col">
-          <!-- Imagen de Portada -->
-          <div class="relative aspect-[4/3] overflow-hidden bg-brand-salad-dark">
-            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80" 
-                 alt="Brundeis Salad - Comida fresca y saludable" 
-                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
-                 loading="lazy"
-                 onerror="this.src='https://placehold.co/800x600/2B3824/faf7f2?text=Brundeis+Salad'">
-            <div class="absolute top-4 left-4">
-              <span class="px-3.5 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-brand-salad-primary text-white shadow-sm">
-                Próximamente
-              </span>
-            </div>
-          </div>
-
-          <!-- Contenido -->
-          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase tracking-widest text-brand-salad-primary font-semibold">Concepto 02</span>
-                <span class="text-xs text-brand-coffee/60 flex items-center gap-1">
-                  <i data-lucide="leaf" class="w-3.5 h-3.5 text-brand-salad-primary"></i> Fresco & Saludable
-                </span>
+            <div class="concept__body">
+              <p class="concept__tag">Delivery por Uber Eats y PedidosYa</p>
+              <h3 class="concept__name">Brundeis Salad</h3>
+              <p>Bowls que armas a tu gusto, ensaladas y la carta Nutrifit &amp; Proteicos: smoothies, waffles proteicos y desayunos que puedes pedir a cualquier hora.</p>
+              <p class="concept__hours" data-hours="salad"></p>
+              <div class="concept__actions">
+                <a class="btn btn--salad" href="https://brundeis-salad.vercel.app" target="_blank" rel="noopener">Ir a Brundeis Salad</a>
+                <a class="btn btn--line" href="https://menudesayunosfit.vercel.app" target="_blank" rel="noopener">Carta Nutrifit</a>
+                <a class="btn btn--line" href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">Instagram</a>
               </div>
-              <h3 class="font-editorial text-2xl sm:text-3xl text-brand-coffee font-medium">
-                Brundeis Salad
-              </h3>
-              <p class="text-sm text-brand-coffee/80 leading-relaxed font-light">
-                Bowls personalizables, ensaladas frescas y desayunos fit con smoothies y waffles proteicos y mucho más pensadas para recargar tu día.
-              </p>
             </div>
+          </article>
 
-            <div class="pt-4 border-t border-brand-sand/70">
-              <button disabled 
-                      class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-brand-salad-light text-brand-salad-dark cursor-not-allowed border border-brand-salad-primary/20">
-                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-salad-primary"></i>
-                <span>Menú en Preparación</span>
-              </button>
-              <p class="text-[11px] text-center text-brand-coffee/60 mt-2">
-                Página independiente en desarrollo para pedidos online
-              </p>
+          <!-- Açaí -->
+          <article class="concept concept--acai">
+            <div class="concept__media">
+              <img src="/img/acai-sm.webp" alt="Tres vasos de açaí con fruta y crema, con el logo de Brundeis" loading="lazy" width="800" height="535">
             </div>
-          </div>
-        </div>
-
-        <!-- 3. BRUNDEIS AÇAÍ (PRÓXIMAMENTE) -->
-        <div class="group bg-brand-cream rounded-3xl overflow-hidden border border-brand-acai-primary/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col">
-          <!-- Imagen de Portada -->
-          <div class="relative aspect-[4/3] overflow-hidden bg-brand-acai-dark">
-            <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=800&q=80" 
-                 alt="Brundeis Açaí - Helados y bowls con toppings" 
-                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
-                 loading="lazy"
-                 onerror="this.src='https://placehold.co/800x600/35142D/faf7f2?text=Brundeis+Acai'">
-            <div class="absolute top-4 left-4">
-              <span class="px-3.5 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-brand-acai-primary text-white shadow-sm">
-                Próximamente
-              </span>
-            </div>
-          </div>
-
-          <!-- Contenido -->
-          <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between">
-                <span class="text-xs uppercase tracking-widest text-brand-acai-primary font-semibold">Concepto 03</span>
-                <span class="text-xs text-brand-coffee/60 flex items-center gap-1">
-                  <i data-lucide="sun" class="w-3.5 h-3.5 text-brand-acai-primary"></i> Energía Frutal
-                </span>
+            <div class="concept__body">
+              <p class="concept__tag">Muy pronto</p>
+              <h3 class="concept__name">Brundeis Açaí</h3>
+              <p>Bowls cremosos y helados de açaí con fruta fresca, granola y frutos secos. Lo estamos terminando de preparar.</p>
+              <p class="concept__hours">Te avisamos en Instagram cuando abra.</p>
+              <div class="concept__actions">
+                <a class="btn btn--acai" href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">Seguir en Instagram</a>
               </div>
-              <h3 class="font-editorial text-2xl sm:text-3xl text-brand-coffee font-medium">
-                Brundeis Açaí
-              </h3>
-              <p class="text-sm text-brand-coffee/80 leading-relaxed font-light">
-                El auténtico sabor del açaí en helados, bowls cremosos y combinaciones con frutas frescas, granolas, frutos secos y toppings prémium para refrescar tus tardes.
-              </p>
             </div>
+          </article>
 
-            <div class="pt-4 border-t border-brand-sand/70">
-              <button disabled 
-                      class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-brand-acai-light text-brand-acai-dark cursor-not-allowed border border-brand-acai-primary/20">
-                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-acai-primary"></i>
-                <span>Menú en Preparación</span>
-              </button>
-              <p class="text-[11px] text-center text-brand-coffee/60 mt-2">
-                Página independiente en desarrollo para pedidos online
-              </p>
-            </div>
-          </div>
         </div>
-
       </div>
+    </section>
 
-      <!-- Banner de Arquitectura de Crecimiento >
-      <div class="mt-12 p-6 rounded-2xl bg-brand-cream border border-brand-sand flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
-        <div class="flex items-center gap-4">
-          <div class="w-10 h-10 rounded-full bg-brand-warm flex items-center justify-center text-brand-bronze shrink-0">
-            <i data-lucide="layers" class="w-5 h-5"></i>
+    <!-- ============ EL LUGAR ============ -->
+    <section class="place" id="el-lugar" aria-labelledby="lugar-title">
+      <div class="wrap place__grid">
+        <div class="place__text">
+          <h2 id="lugar-title" class="h2">Un salón para quedarse</h2>
+          <p>Muro verde, luz cálida de ratán y mesas de madera. Boulevard Brundeis está pensado para que el café se alargue: para reunirte, para trabajar un rato o para pasar con tu perro después de caminar.</p>
+          <ul class="facts">
+            <li><strong>Pet friendly.</strong> Tu mascota es bienvenida en la terraza.</li>
+            <li><strong>Para trabajar.</strong> Mesas cómodas y ambiente tranquilo durante la mañana.</li>
+            <li><strong>Para llevar.</strong> Todo se puede pedir para servir o al paso.</li>
+          </ul>
+        </div>
+
+        <!-- Un día en el Boulevard: sí es una secuencia (por horario) -->
+        <div class="day" aria-labelledby="dia-title">
+          <h3 id="dia-title" class="day__title">Un día en el Boulevard</h3>
+          <ol class="day__list">
+            <li><time>08:00</time><span>Abre Brundeis Salad: smoothies y desayunos Nutrifit.</span></li>
+            <li><time>08:30</time><span>Abre la cafetería. Primer espresso del día.</span></li>
+            <li><time>13:00</time><span>Almuerzo: bowls a tu gusto o platos con sazón peruana.</span></li>
+            <li><time>17:00</time><span>Once: pastelería de autor y café.</span></li>
+            <li><time>22:00</time><span>Cierra la cafetería. Hasta mañana.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="wrap">
+        <header class="section-head section-head--row">
+          <h2 id="galeria-title" class="h2">Galería</h2>
+          <div class="filters" role="group" aria-label="Filtrar fotos">
+            <button class="chip is-active" data-filter="all" aria-pressed="true">Todo</button>
+            <button class="chip" data-filter="lugar" aria-pressed="false">El lugar</button>
+            <button class="chip" data-filter="cafe" aria-pressed="false">Cafetería</button>
+            <button class="chip" data-filter="salad" aria-pressed="false">Salad</button>
+            <button class="chip" data-filter="acai" aria-pressed="false">Açaí</button>
           </div>
-          <div>
-            <h4 class="text-sm font-semibold text-brand-coffee">Arquitectura Escalable Preparada</h4>
-            <p class="text-xs text-brand-coffee/70">Las futuras secciones se integrarán bajo <code class="bg-brand-sand/40 px-1 py-0.5 rounded text-brand-espresso">boulevardbrundeis.cl/salad</code> y <code class="bg-brand-sand/40 px-1 py-0.5 rounded text-brand-espresso">/acai</code> sin interrumpir el servicio.</p>
+        </header>
+
+        <!--
+          CÓMO CAMBIAR FOTOS: sube la foto a /img (versión grande y versión "-sm" pequeña)
+          y cambia "src" y "data-full". "grid__item--wide" hace que la foto ocupe dos columnas.
+        -->
+        <ul class="grid" id="galleryGrid">
+          <li class="grid__item grid__item--wide" data-cat="lugar">
+            <button class="shot" data-full="/img/salon.webp" data-caption="El salón">
+              <img src="/img/salon-sm.webp" alt="Salón de Boulevard Brundeis con mesas de madera y lámparas de ratán" loading="lazy">
+              <span class="shot__cap">El salón</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="cafe">
+            <button class="shot" data-full="/img/vitrina.webp" data-caption="Vitrina de pastelería">
+              <img src="/img/vitrina-sm.webp" alt="Vitrina con tortas y pasteles" loading="lazy">
+              <span class="shot__cap">Vitrina de pastelería</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="cafe">
+            <button class="shot" data-full="/img/latte.webp" data-caption="Café de especialidad">
+              <img src="/img/latte-sm.webp" alt="Latte con arte en la espuma" loading="lazy">
+              <span class="shot__cap">Café de especialidad</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="lugar">
+            <button class="shot" data-full="/img/entrada.webp" data-caption="La entrada">
+              <img src="/img/entrada-sm.webp" alt="Pasillo de entrada del Boulevard con plantas" loading="lazy">
+              <span class="shot__cap">La entrada</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="salad">
+            <button class="shot" data-full="/img/salad-armado.webp" data-caption="Bowl armado a tu gusto">
+              <img src="/img/salad-armado-sm.webp" alt="Bowl de Brundeis Salad armado en la barra" loading="lazy">
+              <span class="shot__cap">Bowl armado a tu gusto</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="acai">
+            <button class="shot" data-full="/img/acai.webp" data-caption="Açaí">
+              <img src="/img/acai-sm.webp" alt="Vasos de açaí con fruta y crema" loading="lazy">
+              <span class="shot__cap">Açaí</span>
+            </button>
+          </li>
+          <li class="grid__item grid__item--wide" data-cat="lugar">
+            <button class="shot" data-full="/img/barra.webp" data-caption="La barra">
+              <img src="/img/barra-sm.webp" alt="Barra con taburetes, espejos y plantas" loading="lazy">
+              <span class="shot__cap">La barra</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="cafe">
+            <button class="shot" data-full="/img/smoothie.webp" data-caption="Smoothie">
+              <img src="/img/smoothie-sm.webp" alt="Smoothie de frutos rojos en copa" loading="lazy">
+              <span class="shot__cap">Smoothie</span>
+            </button>
+          </li>
+          <li class="grid__item grid__item--wide" data-cat="salad">
+            <button class="shot" data-full="/img/meson-salad.webp" data-caption="Mesón de Brundeis Salad">
+              <img src="/img/meson-salad-sm.webp" alt="Mesón de Brundeis Salad frente al muro verde" loading="lazy">
+              <span class="shot__cap">Mesón de Brundeis Salad</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="salad">
+            <button class="shot" data-full="/img/salad-mani.webp" data-caption="Bowl con maní">
+              <img src="/img/salad-mani-sm.webp" alt="Bowl de Brundeis Salad con pollo y maní" loading="lazy">
+              <span class="shot__cap">Bowl con maní</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="cafe">
+            <button class="shot" data-full="/img/frappe.webp" data-caption="Frappé">
+              <img src="/img/frappe-sm.webp" alt="Frappé con crema y salsa de chocolate" loading="lazy">
+              <span class="shot__cap">Frappé</span>
+            </button>
+          </li>
+          <li class="grid__item" data-cat="cafe">
+            <button class="shot" data-full="/img/matcha.webp" data-caption="Bebidas frías">
+              <img src="/img/matcha-sm.webp" alt="Bebida fría en vaso tallado con espuma" loading="lazy">
+              <span class="shot__cap">Bebidas frías</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ NEÓN (el letrero real del local) ============ -->
+    <section class="neon" aria-label="Frase del local">
+      <p class="neon__text" id="neon">Al mal tiempo, un buen postre</p>
+    </section>
+
+    <!-- ============ HORARIOS Y UBICACIÓN ============ -->
+    <section class="visit" id="visitanos" aria-labelledby="visit-title">
+      <div class="wrap visit__grid">
+        <div class="visit__info">
+          <h2 id="visit-title" class="h2">Te esperamos</h2>
+          <address>
+            Av. José Miguel Carrera 1865<br>
+            Antofagasta, Chile
+          </address>
+
+          <div class="visit__buttons">
+            <a class="btn btn--amber" href="https://maps.google.com/?cid=16456252471316631457" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            <a class="btn btn--ghost" href="https://waze.com/ul?ll=-23.659779,-70.4042898&navigate=yes" target="_blank" rel="noopener">Ir con Waze</a>
+          </div>
+
+          <table class="hours" aria-label="Horarios por concepto">
+            <thead>
+              <tr><th scope="col">Día</th><th scope="col">Cafetería</th><th scope="col">Salad</th></tr>
+            </thead>
+            <tbody id="hoursBody"></tbody>
+          </table>
+          <p class="hours__note">Brundeis Açaí abre pronto.</p>
+
+          <div class="contact">
+            <a href="mailto:coffeebrundeis@gmail.com">coffeebrundeis@gmail.com</a>
+            <a href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">Instagram cafetería: @brundeis_cafeteria</a>
+            <a href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">Instagram Salad: @brundeis_salad</a>
           </div>
         </div>
-        <span class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-brand-bronze">
-          Fase 1 Activa
-        </span>
-      </div-->
 
+        <div class="visit__map">
+          <iframe title="Mapa: Boulevard Brundeis, Av. José Miguel Carrera 1865, Antofagasta"
+                  src="https://www.google.com/maps?q=-23.659779,-70.4042898&z=17&output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREGUNTAS ============ -->
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__wrap">
+        <h2 id="faq-title" class="h2">Preguntas frecuentes</h2>
+        <div class="faq__list">
+          <details>
+            <summary>¿Puedo ir con mi perro?</summary>
+            <p>Sí. Boulevard Brundeis es pet friendly y tu mascota es bienvenida en la terraza.</p>
+          </details>
+          <details>
+            <summary>¿Cómo pido para llevar o a domicilio?</summary>
+            <p>Para la cafetería, usa el botón «Pedir en cafetería», que abre la carta oficial. Brundeis Salad tiene delivery por Uber Eats y PedidosYa.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pedir de dos conceptos en la misma mesa?</summary>
+            <p>Sí, todos comparten el mismo salón. Pide un café en la cafetería y un bowl en Salad, y siéntate donde quieras.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="/img/logo.webp" alt="" width="64" height="64" loading="lazy">
+        <div>
+          <p class="footer__name">Boulevard Brundeis</p>
+          <p>Av. José Miguel Carrera 1865, Antofagasta</p>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="Pie de página">
+        <a href="#conceptos">Conceptos</a>
+        <a href="#el-lugar">El lugar</a>
+        <a href="#galeria">Galería</a>
+        <a href="#visitanos">Horarios</a>
+        <a href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener">Carta cafetería</a>
+        <a href="https://brundeis-salad.vercel.app" target="_blank" rel="noopener">Brundeis Salad</a>
+        <a href="https://www.instagram.com/brundeis_cafeteria/" target="_blank" rel="noopener">@brundeis_cafeteria</a>
+        <a href="https://www.instagram.com/brundeis_salad/" target="_blank" rel="noopener">@brundeis_salad</a>
+      </nav>
     </div>
-  </section>
-
-  <!-- ========================================================
-       GALERÍA EDITORIAL DE EXPERIENCIAS
-       ======================================================== -->
-  <section id="galeria" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-    
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-4">
-      <div>
-        <span class="text-xs font-semibold uppercase tracking-[0.28em] text-brand-bronze">Muestra Visual</span>
-        <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-brand-coffee mt-2">
-          Galería del Boulevard
-        </h2>
-      </div>
-      <p class="text-sm text-brand-coffee/70 max-w-md font-light">
-        Selección de momentos, preparaciones y rincones de nuestro local en Antofagasta capturados con luz natural y detalle.
-      </p>
-    </div>
-
-    <!-- Filtros de Galería -->
-    <div class="flex flex-wrap items-center gap-2 mb-8">
-      <button class="gallery-filter-btn px-4 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider bg-brand-coffee text-white transition-colors" data-filter="all">Todos</button>
-      <button class="gallery-filter-btn px-4 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider bg-brand-warm text-brand-coffee/80 hover:bg-brand-sand transition-colors" data-filter="local">Espacio & Salón</button>
-      <button class="gallery-filter-btn px-4 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider bg-brand-warm text-brand-coffee/80 hover:bg-brand-sand transition-colors" data-filter="cafeteria">Cafetería & Dulces</button>
-      <button class="gallery-filter-btn px-4 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider bg-brand-warm text-brand-coffee/80 hover:bg-brand-sand transition-colors" data-filter="saludable">Fresco & Salad</button>
-    </div>
-
-    <!-- Grid Editorial Asimétrico -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
-      
-      <!-- Item 1: Ambiente Salón -->
-      <div class="gallery-item group relative overflow-hidden rounded-2xl bg-brand-sand/40 aspect-[4/5] shadow-sm" data-category="local">
-        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" 
-             alt="Salón interior Boulevard Brundeis" 
-             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-             loading="lazy"
-             onerror="this.src='https://placehold.co/800x1000/2b1e16/faf7f2?text=Salon+Interior'">
-        <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
-          <span class="text-xs uppercase tracking-widest text-brand-sand">Ambiente</span>
-          <span class="font-editorial text-2xl">Salón Contemporáneo</span>
-        </div>
-      </div>
-
-      <!-- Item 2: Cafetería Torta / Dulce -->
-      <div class="gallery-item group relative overflow-hidden rounded-2xl bg-brand-sand/40 aspect-[4/5] shadow-sm" data-category="cafeteria">
-        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" 
-                 alt="Torta artesanal de zanahoria en Brundeis" 
-                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                 loading="lazy"
-                 onerror="this.src='https://placehold.co/800x1000/2b1e16/faf7f2?text=Pasteleria+de+Autor'">
-        <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
-          <span class="text-xs uppercase tracking-widest text-brand-sand">Pastelería</span>
-          <span class="font-editorial text-2xl">Torta de Autor & Café</span>
-        </div>
-      </div>
-
-      <!-- Item 3: Paseo Terraza -->
-      <div class="gallery-item group relative overflow-hidden rounded-2xl bg-brand-sand/40 aspect-[4/5] shadow-sm" data-category="local">
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" 
-             alt="Terraza exterior del Boulevard" 
-             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-             loading="lazy"
-             onerror="this.src='https://placehold.co/800x1000/2b1e16/faf7f2?text=Paseo+Terraza'">
-        <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
-          <span class="text-xs uppercase tracking-widest text-brand-sand">Paseo</span>
-          <span class="font-editorial text-2xl">Terraza al Aire Libre</span>
-        </div>
-      </div>
-
-      <!-- Item 4: Hamburguesa Artesanal -->
-      <div class="gallery-item group relative overflow-hidden rounded-2xl bg-brand-sand/40 aspect-[4/5] shadow-sm" data-category="cafeteria">
-        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" 
-             alt="Hamburguesa especial Brundeis" 
-             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-             loading="lazy"
-             onerror="this.src='https://placehold.co/800x1000/2b1e16/faf7f2?text=Hamburguesa+Brundeis'">
-        <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
-          <span class="text-xs uppercase tracking-widest text-brand-sand">Cocina Brundeis</span>
-          <span class="font-editorial text-2xl">Hamburguesas & Sándwiches</span>
-        </div>
-      </div>
-
-      <!-- Item 5: Fresco / Smoothie / Salad -->
-      <div class="gallery-item group relative overflow-hidden rounded-2xl bg-brand-sand/40 aspect-[4/5] shadow-sm" data-category="saludable">
-        <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=800&q=80" 
-             alt="Smoothie dulce de leche y preparaciones frescas" 
-             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-             loading="lazy"
-             onerror="this.src='https://placehold.co/800x1000/2B3824/faf7f2?text=Smoothie+Salad'">
-        <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
-          <span class="text-xs uppercase tracking-widest text-brand-sand">Bebidas Frescas</span>
-          <span class="font-editorial text-2xl">Smoothies & Jugos Naturales</span>
-        </div>
-      </div>
-
-      <!-- Item 6: Ensaladas e ingredientes -->
-      <div class="gallery-item group relative overflow-hidden rounded-2xl bg-brand-sand/40 aspect-[4/5] shadow-sm" data-category="saludable">
-        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" 
-             alt="Ingredientes frescos y ensaladas Brundeis Salad" 
-             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-             loading="lazy"
-             onerror="this.src='https://placehold.co/800x1000/2B3824/faf7f2?text=Ingredientes+Salad'">
-        <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
-          <span class="text-xs uppercase tracking-widest text-brand-sand">Ingredientes</span>
-          <span class="font-editorial text-2xl">Vegetales & Toppings Frescos</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================================================
-       SECCIÓN: UBICACIÓN, HORARIOS Y CONTACTO
-       ======================================================== -->
-  <section id="ubicacion" class="py-20 sm:py-28 bg-brand-coffee text-brand-cream border-t border-brand-sand/20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-        
-        <!-- Información Confirmada -->
-        <div class="lg:col-span-6 space-y-8">
-          <div>
-            <span class="text-xs font-semibold uppercase tracking-[0.28em] text-brand-gold">Visítanos en Antofagasta</span>
-            <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-brand-cream mt-2">
-              Te esperamos en el Boulevard
-            </h2>
-            <p class="text-sm sm:text-base text-brand-warm/80 font-light mt-3">
-              Un lugar cómodo y céntrico para disfrutar tu desayuno, almuerzo o media tarde.
-            </p>
-          </div>
-
-          <div class="space-y-6 text-sm">
-            <!-- Dirección -->
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-brand-gold">
-                <i data-lucide="map-pin" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-semibold text-white tracking-wide">Dirección Oficial</h4>
-                <p class="text-brand-warm/80 font-light mt-0.5">Av. José Miguel Carrera #1865</p>
-                <p class="text-xs text-brand-warm/60">Antofagasta, Región de Antofagasta, Chile</p>
-                <div class="mt-2.5">
-                  <a href="https://maps.google.com/?cid=16456252471316631457" 
-                     target="_blank" 
-                     rel="noopener noreferrer"
-                     class="inline-flex items-center gap-1.5 text-xs text-brand-gold hover:text-white font-medium underline underline-offset-4 transition-colors">
-                    <span>Abrir en Google Maps</span>
-                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Horarios -->
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-brand-gold">
-                <i data-lucide="clock" class="w-5 h-5"></i>
-              </div>
-              <div class="space-y-1">
-                <h4 class="font-semibold text-white tracking-wide">Horarios Confirmados</h4>
-                <div class="text-brand-warm/80 font-light text-xs sm:text-sm space-y-1">
-                  <p><span class="text-white font-medium">Lunes a Sábado:</span> 08:30 a 22:00 hrs</p>
-                  <p><span class="text-white font-medium">Domingo:</span> 12:00 a 19:30 hrs</p>
-                </div>
-                <div class="pt-1">
-                  <span class="inline-flex items-center gap-1.5 text-xs text-emerald-400 font-medium">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                    <span>Local Abierto en Jornada Habitual</span>
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Pet Friendly & Servicios -->
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-brand-gold">
-                <i data-lucide="heart" class="w-5 h-5"></i>
-              </div>
-              <div>
-                <h4 class="font-semibold text-white tracking-wide">Servicios & Características</h4>
-                <p class="text-brand-warm/80 font-light mt-0.5">Espacio Pet Friendly en terrazas</p>
-                <p class="text-xs text-brand-warm/60">Mesas exteriores, conexión para trabajo y servicio al paso o para servir.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Redes Sociales y Enlaces Oficiales -->
-          <div class="pt-4 border-t border-white/10 flex flex-wrap items-center gap-4">
-            <span class="text-xs uppercase tracking-wider text-brand-warm/60">Canales Directos:</span>
-            <a href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" 
-               target="_blank" 
-               rel="noopener noreferrer" 
-               class="px-4 py-2 rounded-full text-xs font-medium bg-white/10 hover:bg-white/20 text-white transition-colors flex items-center gap-1.5">
-              <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
-              <span>Carta Cafeteria</span>
-            </a>
-            <a href="mailto:coffeebrundeis@gmail.com" 
-               class="px-4 py-2 rounded-full text-xs font-medium bg-white/10 hover:bg-white/20 text-white transition-colors flex items-center gap-1.5">
-              <i data-lucide="mail" class="w-3.5 h-3.5"></i>
-              <span>coffeebrundeis@gmail.com</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Tarjeta de Mapa / Dirección -->
-        <div class="lg:col-span-6">
-          <div class="rounded-3xl overflow-hidden border border-white/20 bg-brand-espresso p-2 shadow-2xl">
-            <!-- Representación Gráfica Interactiva del Mapa de Antofagasta -->
-            <div class="relative w-full h-[380px] rounded-2xl overflow-hidden bg-brand-warm/20 flex flex-col items-center justify-center text-center p-6">
-              <iframe 
-                title="Mapa de Ubicación Boulevard Brundeis Antofagasta"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.452664977464!2d-70.4042898!3d-23.659779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96afd5000606981d%3A0xe4605a6fe6f8cfad!2sJos%C3%A9%20Miguel%20Carrera%201865%2C%201271725%20Antofagasta!5e0!3m2!1ses!2scl!4v1700000000000!5m2!1ses!2scl" 
-                class="w-full h-full border-0 rounded-xl filter contrast-105"
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
-              <div class="absolute bottom-4 left-4 right-4 bg-brand-espresso/90 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center justify-between text-left">
-                <div>
-                  <p class="text-xs font-medium text-white">Av. José Miguel Carrera 1865</p>
-                  <p class="text-[11px] text-white/60">Antofagasta • A pasos de Avenida Brasil</p>
-                </div>
-                <a href="https://maps.google.com/?cid=16456252471316631457" 
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   class="px-3 py-1.5 rounded-lg bg-brand-gold text-brand-espresso text-xs font-semibold hover:bg-white transition-colors">
-                  Ir ahora
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================================================
-       PIE DE PÁGINA (FOOTER)
-       ======================================================== -->
-  <footer class="bg-brand-espresso text-brand-warm/80 py-12 border-t border-white/10 text-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-      
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
-        <!-- Logo Footer -->
-        <div class="flex items-center gap-3">
-          <div class="w-16 h-16 rounded-full overflow-hidden shrink-0 flex items-center justify-center">
-            <img
-             src="/images/logo-b.png"
-             alt="Boulevard Brundeis"
-             class="w-full h-full object-cover scale-[1.29]"
-             />
-          </div>
-          <div class="text-left">
-            <span class="block text-[10px] tracking-[0.25em] text-brand-gold uppercase">Boulevard</span>
-            <span class="font-editorial text-xl tracking-wider text-white">BRUNDEIS</span>
-          </div>
-        </div>
-
-        <!-- Enlaces Rápidos -->
-        <div class="flex flex-wrap justify-center gap-6 text-white/70">
-          <a href="#conceptos" class="hover:text-white transition-colors">Conceptos</a>
-          <a href="#sobre-nosotros" class="hover:text-white transition-colors">El Boulevard</a>
-          <a href="#galeria" class="hover:text-white transition-colors">Galería</a>
-          <a href="#ubicacion" class="hover:text-white transition-colors">Ubicación</a>
-          <a href="https://mi.cuaaq.com/negocio/brundeis-cafeteria" target="_blank" rel="noopener noreferrer" class="text-brand-gold hover:underline">Carta Cafetería</a>
-        </div>
-      </div>
-
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-white/50 text-[11px]">
-        <p>© 2026 Boulevard Brundeis. Antofagasta, Chile. Todos los derechos reservados.</p>
-        <p class="flex items-center gap-1">
-          <span>Diseñado para experiencia digital de alta fidelidad</span>
-        </p>
-      </div>
-
-    </div>
+    <p class="wrap footer__legal">© <span id="year">2026</span> Boulevard Brundeis. Antofagasta, Chile.</p>
   </footer>
 
-  <!-- ========================================================
-       SCRIPTS: INTERACTIVIDAD Y ESTADO
-       ======================================================== -->
-  <script>
-    // Inicializar iconos de Lucide
-    lucide.createIcons();
+  <!-- Visor de fotos -->
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+    <button class="lightbox__close" id="lbClose" aria-label="Cerrar">×</button>
+    <img id="lbImg" alt="">
+    <p id="lbCap"></p>
+  </dialog>
 
-    // Manejo de Menú Móvil
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const menuIconOpen = document.getElementById('menuIconOpen');
-    const menuIconClose = document.getElementById('menuIconClose');
-
-    mobileMenuBtn.addEventListener('click', () => {
-      const isHidden = mobileMenu.classList.contains('hidden');
-      if (isHidden) {
-        mobileMenu.classList.remove('hidden');
-        menuIconOpen.classList.add('hidden');
-        menuIconClose.classList.remove('hidden');
-      } else {
-        mobileMenu.classList.add('hidden');
-        menuIconOpen.classList.remove('hidden');
-        menuIconClose.classList.add('hidden');
-      }
-    });
-
-    // Cerrar menú móvil al hacer click en enlaces
-    document.querySelectorAll('.mobile-nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-        menuIconOpen.classList.remove('hidden');
-        menuIconClose.classList.add('hidden');
-      });
-    });
-
-    // Filtros de Galería
-    const filterButtons = document.querySelectorAll('.gallery-filter-btn');
-    const galleryItems = document.querySelectorAll('.gallery-item');
-
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const filter = btn.getAttribute('data-filter');
-
-        // Estilos activos en botones
-        filterButtons.forEach(b => {
-          b.classList.remove('bg-brand-coffee', 'text-white');
-          b.classList.add('bg-brand-warm', 'text-brand-coffee/80');
-        });
-        btn.classList.remove('bg-brand-warm', 'text-brand-coffee/80');
-        btn.classList.add('bg-brand-coffee', 'text-white');
-
-        // Filtrar elementos con animación fade-in
-        galleryItems.forEach(item => {
-          const category = item.getAttribute('data-category');
-          if (filter === 'all' || category === filter) {
-            item.style.display = 'block';
-            item.classList.add('fade-in');
-          } else {
-            item.style.display = 'none';
-            item.classList.remove('fade-in');
-          }
-        });
-      });
-    });
-
-    // Sombra dinámica en header al hacer scroll
-    const header = document.getElementById('mainHeader');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 20) {
-        header.classList.add('shadow-sm', 'bg-brand-cream/95');
-      } else {
-        header.classList.remove('shadow-sm', 'bg-brand-cream/95');
-      }
-    });
-  </script>
+  <script src="/main.js" defer></script>
 </body>
 </html>
