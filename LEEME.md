@@ -18,4 +18,4 @@ Sitio estático (HTML + CSS + JS), sin instalación ni compilación. Vercel lo p
 ## Si no ves los cambios después de subir
 1. Revisa en Vercel → Deployments que el último deploy diga "Ready" y "Production".
 2. En el navegador, recarga forzada: Ctrl + Shift + R (o Ctrl + F5).
-3. Si cambias el CSS o el JS, sube el número en `styles.css?v=7` y `main.js?v=7` dentro de `index.html` (v=8, v=9...).
+3. Si cambias el CSS o el JS, sube el número en `styles.css?v=8` y `main.js?v=8` dentro de `index.html` (v=8, v=9...).
